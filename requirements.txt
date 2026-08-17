@@ -1,0 +1,7 @@
+pandas
+tensorflow
+matplotlib
+seaborn
+scikit-learn
+imbalanced-learn
+openpyxl
